@@ -4,30 +4,58 @@ An end-to-end machine learning pipeline that forecasts NFL game margins, total p
 
 ---
 
-## 📊 Latest Weekly Slate Projections (Week 13)
+## 📊 Latest Weekly Slate Projections (Week 14)
 
 > *Auto-generated dark-slate summary table featuring pure-stats XGBoost score projections, win probabilities, and projected margins.*
 
-![Week 13 NFL Simple Predictions](predictions/week_13/nfl_predictions_week_13_simple.png)
+![Week 14 NFL Simple Predictions](predictions/week_14/nfl_predictions_week_14_simple.png)
 
-> 🎯 **Want full sportsbook lines & edge breakdowns?** View the [**Week 13 Detailed Matchup Cards (Spreads, Totals & Moneylines)**](predictions/week_13/nfl_predictions_week_13.png) for side-by-side BetMGM odds comparisons and model edge highlights.
+> 🎯 **Want full sportsbook lines & edge breakdowns?** View the [**Week 14 Detailed Matchup Cards (Spreads, Totals & Moneylines)**](predictions/week_14/nfl_predictions_week_14.png) for side-by-side BetMGM odds comparisons and model edge highlights.
 
 ---
 
-## 📈 Prior Week Performance Recap (Week 12)
+## 📈 Prior Week Performance Recap (Week 13)
 
-Across the 11 Sunday/Monday matchups evaluated in Week 12 (`Variance Scale: 1.38x`), the model posted a **6–5 (54.5%)** straight-up record, anchored by a **2–0 (100.0%)** sweep in the High Confidence tier and strong totals accuracy on close games.
+Across all 14 matchups evaluated in Week 13 (`Variance Scale: 1.38x`), the model posted a **5–9 (35.7%)** straight-up record, anchored by a **1–0 (100.0%)** hit in the High Confidence tier and strong margin precision on close games (`0.6` to `1.3` pts error on Steelers/Texans, Chargers/Buccaneers, and Eagles/Cardinals), though several blowout upsets and sub-55% coin-flip picks weighed on overall accuracy.
 
-* **Overall Straight-Up Record:** **6–5 (54.5%)**
-* **High Confidence Picks:** **2–0 (100.0%)** — Bengals (`+10.2` proj. vs. `+10` actual) & Jaguars (`+9.9` proj. vs. `+17` actual)
-* **Medium Confidence Picks:** **1–1 (50.0%)** — Commanders hit (`27–17`); Buccaneers upset at home by Panthers (`20–38`)
-* **Low Confidence / Toss-Up Picks:** **3–4 (42.9%)** — Vikings, Patriots, and 49ers hit; 4 of 7 games decided by $\le 4$ points
-* **Mean Absolute Margin Error (MAE):** **11.15 pts** | **Mean Absolute Total Error:** **8.61 pts** (4 games within 3.1 pts of projected total)
+* **Overall Straight-Up Record:** **5–9 (35.7%)** (`4–2` on home picks, `2–6` on road picks)
+* **High Confidence Picks:** **1–0 (100.0%)** — Buccaneers (`+6.7` proj. vs. `+8` actual, `20–12`)
+* **Medium Confidence Picks:** **3–3 (50.0%)** — Packers (`33–20`), 49ers (`33–23`), and Broncos (`41–10`) hit; road favorites Bengals, Commanders, and Bills upset
+* **Low Confidence / Toss-Up Picks:** **1–6 (14.3%)** — Vikings (`30–17`) hit; all five picks below `54.5%` model blend missed
+* **Mean Absolute Margin Error (MAE):** **11.88 pts** | **Mean Absolute Total Error:** **10.76 pts** (Steelers vs. Texans within `0.6` pts of margin; 49ers vs. Giants within `12.4` pts on a 56-pt shootout)
 
 <details>
-<summary><strong>📋 View Full Week 12 Game-by-Game Results Table</strong></summary>
+<summary><strong>📋 View Full Week 13 Game-by-Game Results Table</strong></summary>
 
 <br>
+
+| Tier | Matchup | Model Pick & Margin | Actual Score & Margin | Result | Proj. Total vs. Actual |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **High** | Chargers @ Buccaneers | **Buccaneers +6.7** (24.1–17.5) | **Buccaneers 20–12** (+8) | **WIN** | 41.6 vs. 32 (-9.6) |
+| **Medium** | Bengals @ Browns | **Bengals +4.9** (24.6–19.7) | **Browns 27–10** (-17) | **LOSS** | 44.3 vs. 37 (-7.3) |
+| **Medium** | Packers @ Saints | **Packers +4.0** (23.5–19.5) | **Packers 33–20** (+13) | **WIN** | 43.0 vs. 53 (+10.0) |
+| **Medium** | 49ers @ Giants | **49ers +3.2** (23.4–20.2) | **49ers 33–23** (+10) | **WIN** | 43.6 vs. 56 (+12.4) |
+| **Medium** | Commanders @ Titans | **Commanders +3.8** (21.8–18.0) | **Titans 27–20** (-7) | **LOSS** | 39.9 vs. 47 (+7.1) |
+| **Medium** | Dolphins @ Broncos | **Broncos +3.2** (21.5–18.3) | **Broncos 41–10** (+31) | **WIN** | 39.8 vs. 51 (+11.2) |
+| **Medium** | Bills @ Patriots | **Bills +3.4** (26.2–22.8) | **Patriots 26–24** (-2) | **LOSS** | 49.0 vs. 50 (+1.0) |
+| **Low** | Chiefs @ Rams | **Rams +1.7** (26.0–24.3) | **Chiefs 17–10** (-7) | **LOSS** | 50.4 vs. 27 (-23.4) |
+| **Low** | Lions @ Falcons | **Falcons +3.2** (25.4–22.2) | **Lions 20–12** (-8) | **LOSS** | 47.6 vs. 32 (-15.6) |
+| **Low** | Jaguars @ Bears | **Jaguars +2.3** (23.7–21.4) | **Bears 27–9** (-18) | **LOSS** | 45.1 vs. 36 (-9.1) |
+| **Low** | Eagles @ Cardinals | **Eagles +0.3** (21.6–21.3) | **Cardinals 39–38** (-1) | **LOSS** | 42.9 vs. 77 (+34.1) |
+| **Low** | Panthers @ Vikings | **Vikings +1.3** (23.8–22.5) | **Vikings 30–17** (+13) | **WIN** | 46.3 vs. 47 (+0.7) |
+| **Low** | Texans @ Steelers | **Steelers +2.4** (25.7–23.3) | **Steelers 13–10** (+3) | **WIN** | 49.0 vs. 23 (-26.0) |
+| **Low** | Cowboys @ Seahawks | **Cowboys +2.3** (23.6–21.3) | **Seahawks 36–10** (-26) | **LOSS** | 44.9 vs. 46 (+1.1) |
+
+*Archive Charts:* [Week 13 Simple Table](predictions/week_13/nfl_predictions_week_13_simple.png) | [Week 13 Detailed Cards](predictions/week_13/nfl_predictions_week_13.png)
+
+</details>
+
+<details>
+<summary><strong>🗂️ Prior Archive: Week 12 Performance Recap (6–5, 54.5%)</strong></summary>
+
+<br>
+
+Across the 11 Sunday/Monday matchups evaluated in Week 12 (`Variance Scale: 1.38x`), the model posted a **6–5 (54.5%)** straight-up record, anchored by a **2–0 (100.0%)** sweep in the High Confidence tier and strong totals accuracy on close games (**Mean Absolute Margin Error:** `11.15 pts` | **Mean Absolute Total Error:** `8.61 pts`).
 
 | Tier | Matchup | Model Pick & Margin | Actual Score & Margin | Result | Proj. Total vs. Actual |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -104,10 +132,11 @@ nfl-predictive-engine/
 ├── models/                                       # Serialized XGBoost model bundles (.joblib)
 ├── predictions/
 │   ├── week_12/                                  # Week 12 archive (JSON & PNG boards)
-│   └── week_13/
-│       ├── predictions_2026_week_13.json         # Weekly JSON payload & odds snapshot
-│       ├── nfl_predictions_week_13_simple.png    # Clean 9-column summary table
-│       └── nfl_predictions_week_13.png           # Detailed 2-column sportsbook card board
+│   ├── week_13/                                  # Week 13 archive (JSON & PNG boards)
+│   └── week_14/
+│       ├── predictions_2026_week_14.json         # Weekly JSON payload & odds snapshot
+│       ├── nfl_predictions_week_14_simple.png    # Clean 9-column summary table
+│       └── nfl_predictions_week_14.png           # Detailed 2-column sportsbook card board
 ├── src/
 │   ├── 02_feature_engineering.py
 │   ├── 03_model_training.py
