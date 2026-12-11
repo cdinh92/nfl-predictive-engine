@@ -51,7 +51,7 @@ Across all 14 matchups evaluated in Week 13 (`Variance Scale: 1.38x`), the model
 </details>
 
 <details>
-<summary><strong>🗂️ Prior Archive: Week 12 Performance Recap (6–5, 54.5%)</strong></summary>
+<summary><strong>📋 View Week 12 Performance Recap & Results Table</strong></summary>
 
 <br>
 
