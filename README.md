@@ -2,15 +2,53 @@
 
 An end-to-end machine learning pipeline that forecasts NFL game margins, total points, win probabilities, and Against-the-Spread (ATS) edges using leak-free rolling efficiency metrics (`nflreadpy` play-by-play EPA, CPOE, and box-score differentials) paired with variance-calibrated XGBoost regressors.
 
-## 📊 Latest Weekly Slate Projections (Week 15)
+## 📊 Latest Weekly Slate Projections (Week 16)
 
 > *Auto-generated dark-slate summary table featuring pure-stats XGBoost score projections, win probabilities, and projected margins.*
 
-![Week 15 NFL Simple Predictions](predictions/week_15/nfl_predictions_week_15_simple.png)
+![Week 16 NFL Simple Predictions](predictions/week_16/nfl_predictions_week_16_simple.png)
 
-> 🎯 **Want full sportsbook lines & edge breakdowns?** View the [**Week 15 Detailed Matchup Cards (Spreads, Totals & Moneylines)**](predictions/week_15/nfl_predictions_week_15.png) for side-by-side BetMGM odds comparisons and model edge highlights.
+> 🎯 **Want full sportsbook lines & edge breakdowns?** View the [**Week 16 Detailed Matchup Cards (Spreads, Totals & Moneylines)**](predictions/week_16/nfl_predictions_week_16.png) for side-by-side BetMGM odds comparisons and model edge highlights.
 
-## 📈 Prior Week Performance Recap (Week 14)
+## 📈 Prior Week Performance Recap (Week 15)
+
+Across the 13 Sunday/Monday matchups evaluated in Week 15 (`Variance Scale: 1.38x`), the model posted a **4–8–1** (`30.8%` excl. tie) straight-up record. Confidence tiering continued to separate signal from noise: the combined **High + Medium tiers finished 3–3 (50.0%)**, while the **Low Confidence / Toss-Up tier went 1–5–1 (16.7%)** during a volatile week marked by major upsets (Saints over Buccaneers, Patriots over Chiefs) and extreme scoring swings (Panthers 45–20, Jets 35–14, Ravens/Steelers 13–13 OT tie).
+
+* **Overall Straight-Up Record:** **4–8–1** (`30.8%` excl. tie)
+* **High Confidence Picks:** **1–1 (50.0%)** — Packers (`+11.1` proj. vs. `+21` actual, `28–7`) hit; Buccaneers (`+8.0` proj.) upset by Saints (`32–20`)
+* **Medium Confidence Picks:** **2–2 (50.0%)** — Giants (`21–13`, `1.6` pts off margin) and Rams (`30–23`, `2.2` pts off margin) hit; Commanders fell by 1 pt (`22–21`) and Chiefs fell (`23–20`)
+* **Low Confidence / Toss-Up Picks:** **1–5–1 (16.7%)** — Contrarian hit on Jaguars (`16–10`, `52.0%` model vs. `34.7%` Vegas); Ravens/Steelers ended in a `13–13` OT tie
+* **Mean Absolute Total Error:** **10.6 pts** (Falcons/Commanders within `2.5` pts of total; Lions/Vikings within `3.4` pts of total)
+
+<details>
+<summary><strong>📋 View Full Week 15 Game-by-Game Results Table</strong></summary>
+
+<br>
+
+| Tier | Matchup | Model Pick & Margin | Actual Score & Margin | Result | Proj. Total vs. Actual |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **High** | Dolphins @ Packers | **Packers +11.1** (29.2–18.2) | **Packers 28–7** (+21) | **WIN** | 47.4 vs. 35 (-12.4) |
+| **High** | Saints @ Buccaneers | **Buccaneers +8.0** (24.3–16.3) | **Saints 32–20** (-12) | **LOSS** | 40.6 vs. 52 (+11.4) |
+| **Medium** | Browns @ Giants | **Giants +6.4** (23.6–17.2) | **Giants 21–13** (+8) | **WIN** | 40.8 vs. 34 (-6.8) |
+| **Medium** | Falcons @ Commanders | **Commanders +2.7** (24.1–21.4) | **Falcons 22–21** (-1) | **LOSS** | 45.5 vs. 43 (-2.5) |
+| **Medium** | Cowboys @ Rams | **Rams +4.8** (25.7–20.9) | **Rams 30–23** (+7) | **WIN** | 46.7 vs. 53 (+6.3) |
+| **Medium** | Patriots @ Chiefs | **Chiefs +3.5** (26.2–22.6) | **Patriots 23–20** (-3) | **LOSS** | 48.8 vs. 43 (-5.8) |
+| **Low** | Bengals @ Panthers | **Bengals +2.6** (25.4–22.8) | **Panthers 45–20** (-25) | **LOSS** | 48.2 vs. 65 (+16.8) |
+| **Low** | Jaguars @ Texans | **Jaguars +2.0** (23.8–21.9) | **Jaguars 16–10** (+6) | **WIN** | 45.7 vs. 26 (-19.7) |
+| **Low** | Ravens @ Steelers | **Ravens +4.8** (25.6–20.8) | **Tie 13–13 OT** (0) | **TIE** | 46.4 vs. 26 (-20.4) |
+| **Low** | Colts @ Titans | **Colts +3.0** (21.8–18.9) | **Titans 20–14** (-6) | **LOSS** | 40.6 vs. 34 (-6.6) |
+| **Low** | Jets @ Cardinals | **Cardinals +6.5** (25.5–19.0) | **Jets 35–14** (-21) | **LOSS** | 44.5 vs. 49 (+4.5) |
+| **Low** | Broncos @ Raiders | **Raiders +4.1** (22.8–18.8) | **Broncos 31–30** (-1) | **LOSS** | 41.6 vs. 61 (+19.4) |
+| **Low** | Lions @ Vikings | **Vikings +0.1** (23.8–23.8) | **Lions 27–24** (-3) | **LOSS** | 47.6 vs. 51 (+3.4) |
+
+*Archive Charts:* [Week 15 Simple Table](predictions/week_15/nfl_predictions_week_15_simple.png) | [Week 15 Detailed Cards](predictions/week_15/nfl_predictions_week_15.png)
+
+</details>
+
+<details>
+<summary><strong>📋 View Week 14 Performance Recap & Results Table</strong></summary>
+
+<br>
 
 Across all 15 matchups evaluated in Week 14 (`Variance Scale: 1.38x`), the model bounced back strongly with an **11–4 (73.3%)** straight-up record, highlighted by a **1–0 (100.0%)** hit in the High Confidence tier, a **4–1 (80.0%)** showing in Medium Confidence, and **6–3 (66.7%)** on Low Confidence / Toss-Up picks. Margin and totals precision were razor-sharp on several games, including **Lions vs. Titans** (`0.8` pts off margin), **Bears vs. Dolphins** (`1.2` pts off margin), **Broncos vs. Jets** (`0.4` pts off margin), and **Bills vs. Packers** (`0.6` pts off margin).
 
@@ -19,11 +57,6 @@ Across all 15 matchups evaluated in Week 14 (`Variance Scale: 1.38x`), the model
 * **Medium Confidence Picks:** **4–1 (80.0%)** — Panthers (`52–35`), Seahawks (`38–10`), 49ers (`27–12`), and Jaguars (`27–9`) hit; Ravens fell by 1 pt (`33–32`)
 * **Low Confidence / Toss-Up Picks:** **6–3 (66.7%)** — Bears (`29–23`), Broncos (`24–22`), Commanders (`22–19 OT`), Bengals (`30–20`), Chargers (`41–18`), and Bills (`40–37`) hit; Patriots, Falcons, and Eagles missed
 * **Mean Absolute Margin Error (MAE):** **11.12 pts** | **Mean Absolute Total Error:** **15.05 pts** (Commanders/Texans within `5.1` pts of total; Bengals/Chiefs within `1.8` pts of total)
-
-<details>
-<summary><strong>📋 View Full Week 14 Game-by-Game Results Table</strong></summary>
-
-<br>
 
 | Tier | Matchup | Model Pick & Margin | Actual Score & Margin | Result | Proj. Total vs. Actual |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -162,10 +195,11 @@ nfl-predictive-engine/
 │   ├── week_12/                                  # Week 12 archive (JSON & PNG boards)
 │   ├── week_13/                                  # Week 13 archive (JSON & PNG boards)
 │   ├── week_14/                                  # Week 14 archive (JSON & PNG boards)
-│   └── week_15/
-│       ├── predictions_2026_week_15.json         # Weekly JSON payload & odds snapshot
-│       ├── nfl_predictions_week_15_simple.png    # Clean 9-column summary table
-│       └── nfl_predictions_week_15.png           # Detailed 2-column sportsbook card board
+│   ├── week_15/                                  # Week 15 archive (JSON & PNG boards)
+│   └── week_16/
+│       ├── predictions_2026_week_16.json         # Weekly JSON payload & odds snapshot
+│       ├── nfl_predictions_week_16_simple.png    # Clean 9-column summary table
+│       └── nfl_predictions_week_16.png           # Detailed 2-column sportsbook card board
 ├── src/
 │   ├── 02_feature_engineering.py
 │   ├── 03_model_training.py
